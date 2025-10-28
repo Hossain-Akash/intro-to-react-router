@@ -1,0 +1,9 @@
+.root-main {
+  display: flex;
+  gap: 60px;
+}
+
+a.active {
+  text-decoration: underline;
+  color: blueviolet;
+}
